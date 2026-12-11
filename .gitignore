@@ -2,3 +2,5 @@ node_modules
 dist
 *.local
 .env
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
