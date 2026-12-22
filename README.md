@@ -6,6 +6,12 @@ Live voice-to-keyboard visualisation and verbal-delivery trainer. Speak into you
 
 It is a voice-training instrument, not a music tool: notes are a way to *see* pitch movement, not targets.
 
+## Screenshots
+
+Shown with a synthesised demo voice.
+
+![Live Studio drawing the pitch of a recorded sentence against a piano keyboard](docs/screenshots/live-studio.png)
+
 ## Run
 
 ```bash
